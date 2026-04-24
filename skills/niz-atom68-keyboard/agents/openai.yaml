@@ -1,0 +1,4 @@
+interface:
+  display_name: "NIZ Atom68 Keyboard"
+  short_description: "NIZ Atom68 setup and Fn reference"
+  default_prompt: "Use $niz-atom68-keyboard to help me configure my NIZ Atom68 keyboard."
