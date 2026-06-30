@@ -11,6 +11,7 @@ folder under `skills/` so package managers and indexers can discover individual
 
 | Skill | Purpose |
 |---|---|
+| `hermes-tweet` | Hermes Agent X/Twitter exploration, reading, summarization, and gated action drafting through Hermes Tweet. |
 | `niz-atom68-keyboard` | NIZ Atom68 / NiZ 68EC(S) Ble keyboard setup, pairing, reset, Fn shortcuts, and settings troubleshooting. |
 
 ## Install
@@ -19,6 +20,12 @@ Install the NIZ Atom68 keyboard skill globally for Codex with the Skills CLI:
 
 ```bash
 npx skills add uxgnod/dx_skills --skill niz-atom68-keyboard -g -a codex
+```
+
+Install Hermes Tweet:
+
+```bash
+npx skills add uxgnod/dx_skills --skill hermes-tweet -g -a codex
 ```
 
 List available skills in this repository:
@@ -59,6 +66,9 @@ settings troubleshooting.
 
 ```text
 skills/
+  hermes-tweet/
+    SKILL.md
+    LICENSE.txt
   niz-atom68-keyboard/
     SKILL.md
     LICENSE.txt
